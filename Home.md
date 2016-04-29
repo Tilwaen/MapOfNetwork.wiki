@@ -5,7 +5,7 @@ To determine definite roles in the team, we're waiting for the meeting at Wednes
 
 ## Team:
 
-Kristýna Leknerová <br/>
+Kristýna Leknerová - backend<br/>
 Petr Beran <br/>
-Magda Kuníková <br/>
+Magda Kuníková - frontend<br/>
 Jakub Mičuda <br/>
