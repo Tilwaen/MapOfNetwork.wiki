@@ -1,10 +1,11 @@
-Wiki page of the PB138 project, map of network connection.
+# Map of network connection
 
-First version, captain's log, stardate 93929.43. To determine definite roles in the team, we're waiting for the meeting at Wednesday.
+First version, captain's log, stardate 93929.43.<br/>
+To determine definite roles in the team, we're waiting for the meeting at Wednesday.
 
-Team:
+## Team:
 
-Kristýna Leknerová
-Petr Beran
-Magda Kuníková
-Jakub Mičuda
+Kristýna Leknerová <br/>
+Petr Beran <br/>
+Magda Kuníková <br/>
+Jakub Mičuda <br/>
