@@ -6,6 +6,6 @@ To determine definite roles in the team, we're waiting for the meeting at Wednes
 ## Team:
 
 Kristýna Leknerová - backend<br/>
-Petr Beran <br/>
+Petr Beran - to be specified after meeting<br/>
 Magda Kuníková - frontend<br/>
-Jakub Mičuda <br/>
+Jakub Mičuda - to be specified after meeting<br/>
