@@ -1,12 +1,12 @@
-# Kristýna Leknerová
-## Java backend
+## Kristýna Leknerová
+### Java backend
 
-# Jakub Mičuda
-## XML backend
+## Jakub Mičuda
+### XML backend
 
-# Magdaléna Kuníková
-## Frontend
+## Magdaléna Kuníková
+### Frontend
 
 
-# Petr Beran
-## Java servlet (The guy who dies first)
+## Petr Beran
+### Java servlet (The guy who dies first)
